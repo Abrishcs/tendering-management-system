@@ -136,6 +136,10 @@ All endpoints are mounted under `/api` in [backend/server.js](backend/server.js)
 
 ## Deployment
 
+> The exact cloud setup used for the live demo (Atlas + Render + Vercel), including every
+> environment variable and the fixes for common errors, is documented in
+> [docs/CLOUD_DEPLOYMENT_RUNBOOK.md](docs/CLOUD_DEPLOYMENT_RUNBOOK.md).
+
 ### Web Frontend → Vercel
 1. Import this repository in **Vercel** and set the **Root Directory** to `web`.
 2. Set the environment variable:
@@ -161,12 +165,8 @@ All endpoints are mounted under `/api` in [backend/server.js](backend/server.js)
 ## Documentation & Screenshots
 
 - Detailed architecture, use-case specs, and implementation guides are available in [docs/](docs/).
-- Add UI screenshots to [docs/screenshots/](docs/screenshots/) and reference them here:
+- Screenshots live in [docs/screenshots/](docs/screenshots/):
 
-```markdown
-<!-- Example once screenshots are added:
-![Web Dashboard](docs/screenshots/web-dashboard.png)
-![Android App](docs/screenshots/mobile-tenders.png)
--->
-```
+### Web Portal
+![WSU Tendering System Web Portal](docs/screenshots/web-home.jpg)
 
