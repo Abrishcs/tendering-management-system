@@ -1,0 +1,262 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#F0F2F5"> <!-- Soft Gray/Blue background -->
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:paddingBottom="40dp">
+
+        <!-- 1. TOP NAVBAR (Dashboard Style) -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="56dp"
+            android:background="#FFFFFF"
+            android:elevation="4dp"
+            android:gravity="center_vertical"
+            android:orientation="horizontal"
+            android:paddingHorizontal="16dp">
+
+            <!-- Logo / Dashboard Icon -->
+            <ImageView
+                android:layout_width="24dp"
+                android:layout_height="24dp"
+                android:src="@android:drawable/ic_menu_view"
+                app:tint="#1565C0"/>
+
+            <TextView
+                android:text="WSU Tendering"
+                android:textColor="#1565C0"
+                android:textStyle="bold"
+                android:textSize="16sp"
+                android:layout_marginStart="12dp"
+                android:layout_weight="1"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"/>
+
+            <!-- User Profile Thumbnail -->
+            <TextView
+                android:text="VB"
+                android:textColor="#FFF"
+                android:textSize="12sp"
+                android:textStyle="bold"
+                android:gravity="center"
+                android:background="@drawable/bg_circle_blue"
+                android:layout_width="32dp"
+                android:layout_height="32dp"
+                android:layout_marginEnd="12dp"/>
+
+            <!-- Logout Button -->
+            <Button
+                android:id="@+id/btnLogout"
+                android:text="Logout"
+                android:textSize="10sp"
+                android:textColor="#FFF"
+                android:backgroundTint="#D32F2F"
+                android:layout_width="wrap_content"
+                android:layout_height="36dp"
+                android:minHeight="0dp"
+                android:paddingVertical="0dp"/>
+        </LinearLayout>
+
+        <TextView
+            android:text="Place Bid"
+            android:textSize="24sp"
+            android:textStyle="bold"
+            android:textColor="#333"
+            android:layout_marginHorizontal="16dp"
+            android:layout_marginTop="20dp"/>
+
+        <!-- 2. LEFT COLUMN (Top on Mobile) - Tender Details -->
+        <androidx.cardview.widget.CardView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginHorizontal="16dp"
+            android:layout_marginTop="16dp"
+            app:cardCornerRadius="8dp"
+            app:cardElevation="2dp"
+            app:cardBackgroundColor="#FFFFFF">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:padding="20dp">
+
+                <TextView
+                    android:text="Tender Details"
+                    android:textColor="#333"
+                    android:textStyle="bold"
+                    android:textSize="16sp"
+                    android:layout_marginBottom="16dp"/>
+
+                <!-- Rows -->
+                <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginBottom="8dp">
+                    <TextView android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:text="Reference" android:textSize="12sp" android:textColor="#666"/>
+                    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="WSU-2025-001" android:textSize="12sp" android:textColor="#333" android:textStyle="bold"/>
+                </LinearLayout>
+                <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginBottom="8dp">
+                    <TextView android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:text="Category" android:textSize="12sp" android:textColor="#666"/>
+                    <TextView android:id="@+id/tvDetailCategory" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Construction" android:textSize="12sp" android:textColor="#333" android:textStyle="bold"/>
+                </LinearLayout>
+                <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginBottom="8dp">
+                    <TextView android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:text="Budget" android:textSize="12sp" android:textColor="#666"/>
+                    <TextView android:id="@+id/tvDetailBudget" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="ETB 11,111,111" android:textSize="12sp" android:textColor="#00C853" android:textStyle="bold"/>
+                </LinearLayout>
+                <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content">
+                    <TextView android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:text="Closing Date" android:textSize="12sp" android:textColor="#666"/>
+                    <TextView android:id="@+id/tvDetailDate" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="2025-11-21" android:textSize="12sp" android:textColor="#D32F2F" android:textStyle="bold"/>
+                </LinearLayout>
+            </LinearLayout>
+        </androidx.cardview.widget.CardView>
+
+        <!-- Two Small Cards (Items & Docs) -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:layout_marginHorizontal="16dp"
+            android:layout_marginTop="12dp">
+            
+            <androidx.cardview.widget.CardView
+                android:layout_width="0dp"
+                android:layout_weight="1"
+                android:layout_height="wrap_content"
+                app:cardCornerRadius="6dp"
+                app:cardElevation="1dp"
+                android:layout_marginEnd="6dp">
+                <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:padding="16dp" android:text="Items to Supply" android:textStyle="bold" android:textColor="#1565C0" android:textSize="12sp"/>
+            </androidx.cardview.widget.CardView>
+
+            <androidx.cardview.widget.CardView
+                android:layout_width="0dp"
+                android:layout_weight="1"
+                android:layout_height="wrap_content"
+                app:cardCornerRadius="6dp"
+                app:cardElevation="1dp"
+                android:layout_marginStart="6dp">
+                <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:padding="16dp" android:text="Tender Documents" android:textStyle="bold" android:textColor="#1565C0" android:textSize="12sp"/>
+            </androidx.cardview.widget.CardView>
+        </LinearLayout>
+
+        <!-- 3. RIGHT COLUMN (Bottom on Mobile) - BID FORM -->
+        <androidx.cardview.widget.CardView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginHorizontal="16dp"
+            android:layout_marginTop="20dp"
+            app:cardCornerRadius="8dp"
+            app:cardElevation="3dp"
+            app:cardBackgroundColor="#FFFFFF"> <!-- Clean White as requested -->
+
+            <!-- Blue header line -->
+            <View android:layout_width="match_parent" android:layout_height="4dp" android:background="#42A5F5"/>
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:padding="24dp">
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Bid Submission Form"
+                    android:textSize="18sp"
+                    android:textStyle="bold"
+                    android:textColor="#1565C0"
+                    android:layout_marginBottom="24dp"/>
+
+                <!-- Inputs -->
+                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Total Bid Amount (ETB) *" android:textSize="12sp" android:textColor="#333" android:layout_marginBottom="4dp"/>
+                <EditText
+                    android:id="@+id/etBidAmount"
+                    android:layout_width="match_parent"
+                    android:layout_height="48dp"
+                    android:background="@drawable/bg_input_box"
+                    android:paddingHorizontal="12dp"
+                    android:hint="0.00"
+                    android:inputType="numberDecimal"
+                    android:layout_marginBottom="16dp"/>
+
+                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Delivery Time (Days) *" android:textSize="12sp" android:textColor="#333" android:layout_marginBottom="4dp"/>
+                <EditText
+                    android:id="@+id/etDeliveryTime"
+                    android:layout_width="match_parent"
+                    android:layout_height="48dp"
+                    android:background="@drawable/bg_input_box"
+                    android:paddingHorizontal="12dp"
+                    android:hint="e.g. 30"
+                    android:inputType="number"
+                    android:layout_marginBottom="16dp"/>
+
+                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Payment Terms *" android:textSize="12sp" android:textColor="#333" android:layout_marginBottom="4dp"/>
+                <FrameLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="48dp"
+                    android:background="@drawable/bg_input_box"
+                    android:layout_marginBottom="16dp">
+                    <Spinner android:id="@+id/spPaymentTerms" android:layout_width="match_parent" android:layout_height="match_parent"/>
+                </FrameLayout>
+
+                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Warranty Period (Months) *" android:textSize="12sp" android:textColor="#333" android:layout_marginBottom="4dp"/>
+                <EditText
+                    android:id="@+id/etWarranty"
+                    android:layout_width="match_parent"
+                    android:layout_height="48dp"
+                    android:background="@drawable/bg_input_box"
+                    android:paddingHorizontal="12dp"
+                    android:hint="e.g. 12"
+                    android:inputType="number"
+                    android:layout_marginBottom="24dp"/>
+
+                <!-- REQUIRED DOCUMENTS SECTION (4 Files) -->
+                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Required Documents *" android:textSize="14sp" android:textStyle="bold" android:textColor="#333" android:layout_marginBottom="12dp"/>
+
+                <!-- File 1: Technical -->
+                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Technical Proposal" android:textSize="12sp" android:textColor="#555"/>
+                <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal" android:background="@drawable/bg_input_box" android:padding="6dp" android:layout_marginBottom="10dp">
+                    <Button android:id="@+id/btnUploadTech" android:text="Choose File" android:textSize="10sp" android:backgroundTint="#EEEEEE" android:textColor="#333" android:layout_width="wrap_content" android:layout_height="32dp" android:minHeight="0dp" android:paddingVertical="0dp"/>
+                    <TextView android:id="@+id/tvFileTech" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="No file chosen" android:layout_gravity="center_vertical" android:layout_marginStart="8dp" android:textSize="12sp"/>
+                </LinearLayout>
+
+                <!-- File 2: Financial -->
+                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Financial Proposal" android:textSize="12sp" android:textColor="#555"/>
+                <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal" android:background="@drawable/bg_input_box" android:padding="6dp" android:layout_marginBottom="10dp">
+                    <Button android:id="@+id/btnUploadFin" android:text="Choose File" android:textSize="10sp" android:backgroundTint="#EEEEEE" android:textColor="#333" android:layout_width="wrap_content" android:layout_height="32dp" android:minHeight="0dp" android:paddingVertical="0dp"/>
+                    <TextView android:id="@+id/tvFileFin" android:text="No file chosen" android:layout_gravity="center_vertical" android:layout_marginStart="8dp" android:textSize="12sp"/>
+                </LinearLayout>
+
+                <!-- File 4: Tax Clearance -->
+                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Tax Clearance Certificate" android:textSize="12sp" android:textColor="#555"/>
+                <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal" android:background="@drawable/bg_input_box" android:padding="6dp" android:layout_marginBottom="10dp">
+                    <Button android:id="@+id/btnUploadTax" android:text="Choose File" android:textSize="10sp" android:backgroundTint="#EEEEEE" android:textColor="#333" android:layout_width="wrap_content" android:layout_height="32dp" android:minHeight="0dp" android:paddingVertical="0dp"/>
+                    <TextView android:id="@+id/tvFileTax" android:text="No file chosen" android:layout_gravity="center_vertical" android:layout_marginStart="8dp" android:textSize="12sp"/>
+                </LinearLayout>
+
+                <!-- File 5: Additional -->
+                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Additional Documents (Optional)" android:textSize="12sp" android:textColor="#555"/>
+                <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal" android:background="@drawable/bg_input_box" android:padding="6dp" android:layout_marginBottom="20dp">
+                    <Button android:id="@+id/btnUploadAdd" android:text="Choose Files" android:textSize="10sp" android:backgroundTint="#EEEEEE" android:textColor="#333" android:layout_width="wrap_content" android:layout_height="32dp" android:minHeight="0dp" android:paddingVertical="0dp"/>
+                    <TextView android:id="@+id/tvFileAdd" android:text="No file chosen" android:layout_gravity="center_vertical" android:layout_marginStart="8dp" android:textSize="12sp"/>
+                </LinearLayout>
+
+                <!-- SUBMIT -->
+                <Button
+                    android:id="@+id/btnSubmitFinal"
+                    android:layout_width="match_parent"
+                    android:layout_height="50dp"
+                    android:text="Submit Bid"
+                    android:textStyle="bold"
+                    android:backgroundTint="#00C853"
+                    android:elevation="2dp"/>
+
+            </LinearLayout>
+        </androidx.cardview.widget.CardView>
+
+    </LinearLayout>
+</ScrollView>

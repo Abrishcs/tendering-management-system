@@ -1,0 +1,52 @@
+# Dependencies
+node_modules/
+**/node_modules/
+
+# Environment variables (never commit secrets)
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+.env.cloudinary-disabled
+**/.env
+**/.env.local
+**/.env.*.local
+!**/.env.example
+!.env.example
+
+# Logs & crash dumps
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+hs_err_pid*.log
+
+# Backend uploads & temporary files
+backend/uploads/*
+!backend/uploads/.gitkeep
+backend/tmp/
+
+# Web build outputs
+web/build/
+web/dist/
+
+# Android / Gradle / IntelliJ
+mobile/.gradle/
+mobile/build/
+mobile/**/build/
+mobile/.idea/
+mobile/.kotlin/
+mobile/local.properties
+*.apk
+*.aab
+*.ap_
+*.dex
+*.hprof
+
+# OS & Editor files
+.DS_Store
+Thumbs.db
+.vscode/
+*.swp
+*.swo

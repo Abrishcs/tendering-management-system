@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:padding="16dp"
+    android:background="@drawable/card_background"
+    android:layout_marginVertical="8dp">
+
+    <TextView
+        android:id="@+id/tvTenderTitle"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Bid for Tender #..."
+        android:textSize="18sp"
+        android:textStyle="bold"
+        android:textColor="#1A5276"
+        android:layout_marginBottom="8dp" />
+
+    <TextView
+        android:id="@+id/tvBidAmount"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Amount: $0.00"
+        android:textSize="16sp"
+        android:textColor="#333333"
+        android:layout_marginBottom="4dp" />
+
+    <TextView
+        android:id="@+id/tvProposal"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Proposal: ..."
+        android:textSize="14sp"
+        android:textColor="#666666"
+        android:maxLines="3"
+        android:ellipsize="end"
+        android:layout_marginBottom="8dp" />
+
+    <TextView
+        android:id="@+id/tvStatus"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Pending"
+        android:textSize="14sp"
+        android:textStyle="bold"
+        android:paddingLeft="8dp"
+        android:paddingRight="8dp"
+        android:paddingTop="4dp"
+        android:paddingBottom="4dp"
+        android:textColor="#FFFFFF"
+        android:background="#FF9800" />
+
+    <TextView
+        android:id="@+id/tvCreatedAt"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Submitted on: YYYY-MM-DD"
+        android:textSize="12sp"
+        android:textColor="#999999"
+        android:gravity="end"
+        android:layout_marginTop="8dp" />
+
+</LinearLayout>

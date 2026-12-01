@@ -1,0 +1,117 @@
+<resources>
+    <string name="app_name">WSU Tender</string>
+    <string name="wsu_long">Wolaita Sodo University</string>
+    <string name="wsu_system">Tender Management System</string>
+    <string name="sign_in_section">Sign In</string>
+    <string name="email_hint">Email Address</string>
+    <string name="password_hint">Password</string>
+    <string name="remember">Remember me</string>
+    <string name="sign_in_btn">Sign In</string>
+    <string name="new_here">New here? Create Account</string>
+    <string name="register_blue">Register as a Bidder</string>
+    <string name="create_account">Create Your Account</string>
+    <string name="full_name">Full Name</string>
+    <string name="email">Email Address</string>
+    <string name="password">Password</string>
+    <string name="have_account">Already have an account? </string>
+    <string name="sign_in_blue">Sign In</string>
+    <string name="welcome_vendor">Welcome Vendor</string>
+    <string name="welcome_sub">We are glad to have you</string>
+    <string name="active_tenders">ACTIVE TENDERS</string>
+    <string name="total_bids">TOTAL BIDS</string>
+    <string name="completed">COMPLETED</string>
+    <string name="my_bids">MY BIDS</string>
+    <string name="open_bidding">Open for bidding</string>
+    <string name="submitted_prop">Submitted proposals</string>
+    <string name="finished_tenders">Finished tenders</string>
+    <string name="your_submissions">Your submissions</string>
+    <string name="trend_up">+12%</string>
+    <string name="trend_down">-5%</string>
+    <string name="activity_title">Tender Activity Over Time</string>
+    <string name="status_title">Status Distribution</string>
+    <string name="quick_actions">Quick Actions</string>
+    <string name="view_my_bids">View My Bids</string>
+    <string name="view_my_bids_sub">Track your bid submissions</string>
+    <string name="download_docs">Download Documents</string>
+    <string name="download_docs_sub">Download tender documents</string>
+    <string name="notifications">Notifications</string>
+    <string name="notifications_sub">View recent updates</string>
+    <string name="register_bidder_title">Register as Bidder</string>
+    <string name="register_subtitle">Create your account to start bidding</string>
+    <string name="section_company">Company Information</string>
+    <string name="company_name">Company Name</string>
+    <string name="contact_person">Contact Person</string>
+    <string name="email_address">Email Address</string>
+    <string name="phone_number">Phone Number</string>
+    <string name="address">Address</string>
+    <string name="city">City</string>
+    <string name="region">Region</string>
+    <string name="company_desc">Company Description</string>
+    <string name="website_optional">Website (Optional)</string>
+    <string name="section_security">🔐 Account Security</string>
+    <string name="confirm_password">Confirm Password*</string>
+    <string name="submit_registration">Submit Registration</string>
+
+    <string-array name="payment_purposes">
+        <item>Select payment purpose</item>
+        <item>document_download_fee</item>
+        <item>tender_fee</item>
+        <item>bid_bond</item>
+        <item>performance_bond</item>
+        <item>advance_payment</item>
+        <item>final_payment</item>
+        <item>penalty</item>
+    </string-array>
+
+    <string-array name="payment_methods">
+        <item>bank_transfer</item>
+        <item>mobile_money</item>
+        <item>telebirr</item>
+        <item>cash</item>
+        <item>check</item>
+    </string-array>
+    <string name="welcome_back">Welcome back, %1$s! 👋</string>
+    <string name="manage_tasks">Manage your tasks and explore new opportunities</string>
+    <string name="quick_actions_title">🚀 Quick Actions</string>
+    <string name="browse_tenders_title">Browse Tenders</string>
+    <string name="browse_tenders_sub">Find new opportunities</string>
+    <string name="my_bids_title">My Bids</string>
+    <string name="my_bids_sub">Track your submissions</string>
+    <string name="payments_title">Payments</string>
+    <string name="payments_sub">Manage fees and receipts</string>
+    <string name="complaints_title">Complaints</string>
+    <string name="complaints_sub">Report issues and view responses</string>
+    <string name="feedback_title">Feedback</string>
+    <string name="feedback_sub">Share your experience</string>
+    <string name="admin_actions_title">🛠️ Admin Actions</string>
+    <string name="employee_mgmt_title">Employee Management</string>
+    <string name="employee_mgmt_sub">Register and manage staff</string>
+    <string name="switch_language">አማርኛ</string>
+    <string name="err_company_req">Company name is required</string>
+    <string name="err_contact_req">Contact person is required</string>
+    <string name="err_email_req">Email is required</string>
+    <string name="err_email_invalid">Enter a valid email address</string>
+    <string name="err_phone_req">Phone number is required</string>
+    <string name="err_address_req">Address is required</string>
+    <string name="err_city_req">City is required</string>
+    <string name="err_region_req">Region is required</string>
+    <string name="err_cert_req">Please select registration certificate</string>
+    <string name="err_pass_req">Password is required</string>
+    <string name="err_pass_len">Password must be at least 8 characters</string>
+    <string name="err_pass_confirm">Please confirm your password</string>
+    <string name="err_pass_match">Passwords do not match</string>
+    <string name="msg_reg_success">Registration successful! Please wait for admin approval.</string>
+    <string name="msg_reg_failed">Registration failed</string>
+    <string name="msg_upload_failed">File upload failed</string>
+    <string name="msg_login_success">Login Successful!</string>
+    <string name="msg_login_pending">Account is PENDING/INACTIVE (403)</string>
+    <string name="msg_login_wrong_pass">Wrong Password (401)</string>
+    <string name="msg_login_server_err">Server Error: %1$d</string>
+    <string name="msg_login_parse_err">Error parsing response</string>
+    <string name="msg_conn_failed">Connection Failed: %1$s</string>
+    <string name="msg_enter_email_pass">Please enter email and password</string>
+    <string name="report_title">Generate PDF Report</string>
+    <string name="report_sub">Download a summary of your activities</string>
+    <string name="msg_report_generated">Report generated: %1$s</string>
+    <string name="msg_report_failed">Failed to generate report</string>
+</resources>

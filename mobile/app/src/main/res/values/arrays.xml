@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="regions_array">
+        <item>Select Region</item>
+        <item>Afar</item>
+        <item>Amhara</item>
+        <item>Benishangul-Gumuz</item>
+        <item>Central Ethiopia Regional State</item>
+        <item>Gambela</item>
+        <item>Harari</item>
+        <item>Oromia</item>
+        <item>Sidama</item>
+        <item>Somali</item>
+        <item>South Ethiopia Regional State</item>
+        <item>Southwest Ethiopia Peoples\' Region</item>
+        <item>Tigray</item>
+        <item>Addis Ababa</item>
+        <item>Dire Dawa</item>
+    </string-array>
+</resources>

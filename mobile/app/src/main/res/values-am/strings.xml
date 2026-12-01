@@ -1,0 +1,113 @@
+<resources>
+    <string name="app_name">ወላይታ ሶዶ ዩኒቨርሲቲ ጨረታ</string>
+    <string name="wsu_long">ወላይታ ሶዶ ዩኒቨርሲቲ</string>
+    <string name="wsu_system">የጨረታ አስተዳደር ሥርዓት</string>
+    <string name="sign_in_section">ይግቡ</string>
+    <string name="email_hint">የኢሜል አድራሻ</string>
+    <string name="password_hint">የይለፍ ቃል</string>
+    <string name="remember">አስታውሰኝ</string>
+    <string name="sign_in_btn">ይግቡ</string>
+    <string name="new_here">አዲስ ነዎት? መለያ ይፍጠሩ</string>
+    <string name="register_blue">እንደ ተጫራች ይመዝገቡ</string>
+    <string name="create_account">መለያዎን ይፍጠሩ</string>
+    <string name="full_name">ሙሉ ስም</string>
+    <string name="email">የኢሜል አድራሻ</string>
+    <string name="password">የይለፍ ቃል</string>
+    <string name="have_account">ቀድሞውኑ መለያ አለዎት? </string>
+    <string name="sign_in_blue">ይግቡ</string>
+    <string name="welcome_vendor">እንኳን ደህና መጡ</string>
+    <string name="welcome_sub">ከእኛ ጋር በመሆንዎ ደስተኞች ነን</string>
+    <string name="active_tenders">ንቁ ጨረታዎች</string>
+    <string name="total_bids">ጠቅላላ ጨረታዎች</string>
+    <string name="completed">የተጠናቀቁ</string>
+    <string name="my_bids">የእኔ ጨረታዎች</string>
+    <string name="open_bidding">ለጨረታ ክፍት</string>
+    <string name="submitted_prop">የቀረቡ ፕሮፖዛሎች</string>
+    <string name="finished_tenders">የተጠናቀቁ ጨረታዎች</string>
+    <string name="your_submissions">የእርስዎ ግቤቶች</string>
+    <string name="quick_actions">ፈጣን እርምጃዎች</string>
+    <string name="view_my_bids">የእኔን ጨረታዎች ይመልከቱ</string>
+    <string name="view_my_bids_sub">የጨረታ ግቤቶችዎን ይከታተሉ</string>
+    <string name="download_docs">ሰነዶችን ያውርዱ</string>
+    <string name="download_docs_sub">የጨረታ ሰነዶችን ያውርዱ</string>
+    <string name="notifications">ማሳወቂያዎች</string>
+    <string name="notifications_sub">የቅርብ ጊዜ ዝመናዎችን ይመልከቱ</string>
+    <string name="register_bidder_title">እንደ ተጫራች ይመዝገቡ</string>
+    <string name="register_subtitle">መጫረት ለመጀመር መለያዎን ይፍጠሩ</string>
+    <string name="section_company">የኩባንያ መረጃ</string>
+    <string name="company_name">የኩባንያ ስም</string>
+    <string name="contact_person">ተጠሪ ሰው</string>
+    <string name="email_address">የኢሜል አድራሻ</string>
+    <string name="phone_number">ስልክ ቁጥር</string>
+    <string name="address">አድራሻ</string>
+    <string name="city">ከተማ</string>
+    <string name="region">ክልል</string>
+    <string name="company_desc">የኩባንያ መግለጫ</string>
+    <string name="website_optional">ድህረ ገጽ (አማራጭ)</string>
+    <string name="section_security">🔐 የመለያ ደህንነት</string>
+    <string name="confirm_password">የይለፍ ቃል ያረጋግጡ*</string>
+    <string name="submit_registration">ምዝገባውን ያቅርቡ</string>
+
+    <string-array name="payment_purposes">
+        <item>የክፍያ ዓላማ ይምረጡ</item>
+        <item>የሰነድ ማውረጃ ክፍያ</item>
+        <item>የጨረታ ክፍያ</item>
+        <item>የጨረታ ማስከበሪያ</item>
+        <item>የውል ማስከበሪያ</item>
+        <item>ቅድመ ክፍያ</item>
+        <item>የመጨረሻ ክፍያ</item>
+        <item>ቅጣት</item>
+    </string-array>
+
+    <string-array name="payment_methods">
+        <item>የባንክ ዝውውር</item>
+        <item>የሞባይል ገንዘብ</item>
+        <item>ቴሌብር</item>
+        <item>ጥሬ ገንዘብ</item>
+        <item>ቼክ</item>
+    </string-array>
+    <string name="welcome_back">እንኳን ደህና መጡ፣ %1$s! 👋</string>
+    <string name="manage_tasks">ተግባሮችዎን ያስተዳድሩ እና አዳዲስ ዕድሎችን ያስሱ</string>
+    <string name="quick_actions_title">🚀 ፈጣን እርምጃዎች</string>
+    <string name="browse_tenders_title">ጨረታዎችን ያስሱ</string>
+    <string name="browse_tenders_sub">አዳዲስ ዕድሎችን ያግኙ</string>
+    <string name="my_bids_title">የእኔ ጨረታዎች</string>
+    <string name="my_bids_sub">ያቀረቧቸውን ጨረታዎች ይከታተሉ</string>
+    <string name="payments_title">ክፍያዎች</string>
+    <string name="payments_sub">ክፍያዎችን እና ደረሰኞችን ያስተዳድሩ</string>
+    <string name="complaints_title">ቅሬታዎች</string>
+    <string name="complaints_sub">ችግሮችን ያሳውቁ እና ምላሾችን ይመልከቱ</string>
+    <string name="feedback_title">አስተያየት</string>
+    <string name="feedback_sub">ልምድዎን ያካፍሉ</string>
+    <string name="admin_actions_title">🛠️ የአስተዳዳሪ እርምጃዎች</string>
+    <string name="employee_mgmt_title">የሰራተኞች አስተዳደር</string>
+    <string name="employee_mgmt_sub">ሰራተኞችን ይመዝግቡ እና ያስተዳድሩ</string>
+    <string name="switch_language">English</string>
+    <string name="err_company_req">የኩባንያ ስም ያስፈልጋል</string>
+    <string name="err_contact_req">ተጠሪ ሰው ያስፈልጋል</string>
+    <string name="err_email_req">ኢሜል ያስፈልጋል</string>
+    <string name="err_email_invalid">ትክክለኛ የኢሜል አድራሻ ያስገቡ</string>
+    <string name="err_phone_req">ስልክ ቁጥር ያስፈልጋል</string>
+    <string name="err_address_req">አድራሻ ያስፈልጋል</string>
+    <string name="err_city_req">ከተማ ያስፈልጋል</string>
+    <string name="err_region_req">ክልል ያስፈልጋል</string>
+    <string name="err_cert_req">እባክዎን የምዝገባ ምስክር ወረቀት ይምረጡ</string>
+    <string name="err_pass_req">የይለፍ ቃል ያስፈልጋል</string>
+    <string name="err_pass_len">የይለፍ ቃል ቢያንስ 8 ቁምፊዎች መሆን አለበት</string>
+    <string name="err_pass_confirm">እባክዎን የይለፍ ቃልዎን ያረጋግጡ</string>
+    <string name="err_pass_match">የይለፍ ቃሎች አይዛመዱም</string>
+    <string name="msg_reg_success">ምዝገባው ተሳክቷል! እባክዎን የአስተዳዳሪውን ይሁንታ ይጠብቁ።</string>
+    <string name="msg_reg_failed">ምዝገባው አልተሳካም</string>
+    <string name="msg_upload_failed">የፋይል ጭነት አልተሳካም</string>
+    <string name="msg_login_success">መግባት ተሳክቷል!</string>
+    <string name="msg_login_pending">መለያው በመጠባበቅ ላይ/አልነቃም (403)</string>
+    <string name="msg_login_wrong_pass">የተሳሳተ የይለፍ ቃል (401)</string>
+    <string name="msg_login_server_err">የአገልጋይ ስህተት: %1$d</string>
+    <string name="msg_login_parse_err">ምላሹን መተንተን አልተቻለም</string>
+    <string name="msg_conn_failed">ግንኙነት አልተሳካም: %1$s</string>
+    <string name="msg_enter_email_pass">እባክዎን ኢሜል እና የይለፍ ቃል ያስገቡ</string>
+    <string name="report_title">የፒዲኤፍ ሪፖርት ያውጡ</string>
+    <string name="report_sub">የእንቅስቃሴዎችዎን ማጠቃለያ ያውርዱ</string>
+    <string name="msg_report_generated">ሪፖርቱ ወጥቷል: %1$s</string>
+    <string name="msg_report_failed">ሪፖርት ማውጣት አልተቻለም</string>
+</resources>

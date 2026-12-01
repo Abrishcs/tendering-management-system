@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- ========================================== -->
+    <!-- 1. STANDARD THEME COLORS                   -->
+    <!-- ========================================== -->
+    <color name="purple_200">#FFBB86FC</color>
+    <color name="purple_500">#6200EE</color>
+    <color name="purple_700">#3700B3</color>
+    <color name="teal_200">#03DAC5</color>
+    <color name="teal_700">#018786</color>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+
+    <!-- PREMIUM WEB THEME COLORS (Wolaita Sodo University) -->
+    <color name="wsu_gold">#f59e0b</color>
+    <color name="wsu_gold_dark">#d97706</color>
+    <color name="wsu_gold_light">#fbbf24</color>
+    <color name="wsu_gold_border">#E6B325</color>
+    
+    <color name="slate_50">#f8fafc</color>
+    <color name="slate_100">#f1f5f9</color>
+    <color name="slate_200">#e2e8f0</color>
+    <color name="slate_300">#cbd5e1</color>
+    <color name="slate_400">#94a3b8</color>
+    <color name="slate_500">#64748b</color>
+    <color name="slate_600">#475569</color>
+    <color name="slate_700">#334155</color>
+    <color name="slate_800">#1e293b</color>
+    <color name="slate_900">#0f172a</color>
+
+    <color name="cream_bg">#fff7ed</color>
+    <color name="warm_accent">#fed7aa</color>
+    
+    <color name="success_green">#10b981</color>
+    <color name="success_green_dark">#059669</color>
+    <color name="error_red">#ef4444</color>
+    <color name="error_red_dark">#dc2626</color>
+    <color name="info_blue">#3b82f6</color>
+    <color name="info_blue_dark">#1e40af</color>
+    <color name="red_600">#DC2626</color>
+    <color name="green_600">#16A34A</color>
+
+    <!-- Map old names to new colors for compatibility -->
+    <color name="colorPrimary">#f59e0b</color>
+    <color name="colorPrimaryDark">#d97706</color>
+    <color name="colorAccent">#f59e0b</color>
+
+    <color name="login_grad_start">#0f172a</color>
+    <color name="login_grad_center">#1e293b</color>
+    <color name="login_grad_end">#334155</color>
+
+    <color name="logo_grad_start">#f59e0b</color>
+    <color name="logo_grad_end">#d97706</color>
+
+    <color name="page_bg">#f8fafc</color>
+    <color name="title_dark">#1e293b</color>
+    <color name="subtitle_grey">#64748b</color>
+    <color name="divider_gray">#e2e8f0</color>
+
+    <!-- Compatibility colors for old drawables -->
+    <color name="purple_grad_start">#1e293b</color>
+    <color name="purple_grad_end">#334155</color>
+    <color name="page_start">#f8fafc</color>
+    <color name="page_end">#f1f5f9</color>
+    <color name="blue_start">#3b82f6</color>
+    <color name="blue_end">#1e40af</color>
+    <color name="green_start">#10b981</color>
+    <color name="green_end">#059669</color>
+    <color name="purple_start">#0f172a</color>
+    <color name="purple_end">#1e293b</color>
+</resources>
